@@ -20,7 +20,7 @@
 ## Selected Projects
 
 - **[European Tech Opportunities 2027](https://github.com/simonesiega/european-tech-opportunities-2027)** `live · v1.0.0` – Discover tech internships and new-grad roles across Europe for the 2027 hiring cycle. An automated Python pipeline collects, classifies, and checks listings for a [public directory](https://techopportunities.eu/).
-- **[codex-limits](https://github.com/simonesiega/codex-limits)** `stable · v1.3.1` – Monitor OpenAI Codex usage limits, reset times, and reset credits from the terminal. Cross-platform CLI/TUI with JSON output for automation and integrations for OpenCode, pi, and GitHub Copilot CLI. Available on [npm](https://www.npmjs.com/package/@simonesiega/codex-limits) with <!-- codex-downloads:start -->3.8K+ downloads<!-- codex-downloads:end -->.
+- **[codex-limits](https://github.com/simonesiega/codex-limits)** `stable · v1.4.0` – Monitor OpenAI Codex usage limits, reset times, and reset credits from the terminal. Cross-platform CLI/TUI with JSON output for automation and integrations for OpenCode, pi, and GitHub Copilot CLI. Available on [npm](https://www.npmjs.com/package/@simonesiega/codex-limits) with <!-- codex-downloads:start -->3.8K+ downloads<!-- codex-downloads:end -->.
 - **[fluid-simulation](https://github.com/simonesiega/fluid-simulation)** `in development` – Interactive 2D fluid-simulation prototype in C++20, currently focused on CPU density and velocity fields, with OpenGL Compute and CUDA backends planned for reproducible performance comparisons.
 - **[cfg-parser](https://github.com/simonesiega/cfg-parser)** – Rust CLI for parsing and evaluating arithmetic expressions using a hand-written recursive-descent parser, supporting operator precedence, implicit multiplication, and roots.
 
@@ -32,5 +32,5 @@
 ## Resources & Practice
 
 - **[UNIPD Computer Engineering](https://github.com/simonesiega/unipd-computer-engineering)** – Student-maintained LaTeX collection of lecture notes, exercises, proofs, and diagrams for Computer Engineering at the University of Padua, with reproducible builds and a [website to browse courses and read or download PDFs](https://notes.simonesiega.com/courses.html).
+- **[Agent Skills](https://github.com/simonesiega/agent-skills)** `ongoing` – Collection of reusable AI agent skills for automating repetitive software development tasks and maintaining consistent workflows across projects and coding agents.
 - **[LeetCode Solutions](https://github.com/simonesiega/leetcode-solutions)** `ongoing` – Python solutions following the [NeetCode All roadmap](https://neetcode.io/roadmap) and company-specific interview practice, organized by topic with progress tracking, personal difficulty ratings, and complexity notes.
-
