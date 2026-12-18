@@ -1,0 +1,65 @@
+name: Update npm downloads
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/update-npm-downloads.yml
+      - scripts/update_npm_downloads.py
+      - tests/test_update_npm_downloads.py
+  push:
+    paths:
+      - .github/workflows/update-npm-downloads.yml
+      - scripts/update_npm_downloads.py
+      - tests/test_update_npm_downloads.py
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -B -m unittest discover -s tests -p "test_*.py"
+
+  update:
+    if: >-
+      github.ref_type == 'branch' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    needs: test
+    permissions:
+      contents: write
+    concurrency:
+      group: npm-downloads-${{ github.ref }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python scripts/update_npm_downloads.py
+
+      - name: Publish the updated count
+        run: |
+          changes=$(git status --porcelain=v1 --untracked-files=all --ignored=matching)
+          case "$changes" in
+            "") echo "Download count is unchanged."; exit 0 ;;
+            " M README.md") ;;
+            *) printf 'Unexpected working tree changes:\n%s\n' "$changes" >&2; exit 1 ;;
+          esac
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --only -m "chore(profile): update npm download count" -- README.md
+          git push origin "HEAD:${GITHUB_REF}"
