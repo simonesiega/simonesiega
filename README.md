@@ -5,7 +5,7 @@ I'm a Computer Engineering student at the [University of Padua](https://www.unip
 ## Selected Projects
 
 - **[European Tech Opportunities 2027](https://github.com/simonesiega/european-tech-opportunities-2027)** — An automated [directory](https://techopportunities.eu/) of internships and new grad roles across Europe.
-- **[Codex Limits](https://github.com/simonesiega/codex-limits)** — A cross-platform CLI for monitoring Codex usage and reset times. <!-- codex-downloads:start -->[4.1K+ npm downloads](https://www.npmjs.com/package/@simonesiega/codex-limits)<!-- codex-downloads:end -->.
+- **[Codex Limits](https://github.com/simonesiega/codex-limits)** — A cross-platform CLI for monitoring Codex usage and reset times. <!-- codex-downloads:start -->[4.2K+ npm downloads](https://www.npmjs.com/package/@simonesiega/codex-limits)<!-- codex-downloads:end -->.
 - **[Fluid Simulation](https://github.com/simonesiega/fluid-simulation)** — Interactive 2D fluid simulation in C++20. *In development.*
 - **[CFG Parser](https://github.com/simonesiega/cfg-parser)** — A handwritten recursive-descent parser in Rust.
 
